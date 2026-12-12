@@ -6,27 +6,53 @@
 
 ## 1. The strategic bet
 
-> Run the platform: This means we invest time and money in:
+> Rock: Run the Platform
 >
-> - Availability: keeping the platform available 24/7, so customers can shop and  stores can run which protects revenue  loss and operational continuity
+> Strategic objective
 >
-> - Effiency: operating the platform efficiently and at scale, reducing incidents, manual intervention and operational costs while enabling business growth.
+> We invest in running and continuously improving a reliable, efficient and high-performing platform that supports our customers, stores and business operations. This protects existing revenue, reduces operational costs and enables sustainable growth.
 >
-> - Performance: keeping the platform running smoothly, reliably and fast, improving the online customer experience and increasing conversion.
+> The three strategic bets, with financial value
 >
-> The strategic value is to protect existing revenue, generate additional revenue and optimize operational costs.
+> Strategic bet	What we aim to achieve	Financial value per prevented incident
 >
-> Value driver	What you need to quantify
+> 1. Availability – Protect the business	Keep the platform available 24/7 so customers can order and stores can operate. Prevent downtime and protect business continuity.	€27,000 in protected contribution margin
 >
-> Availability: 1 minute of downtime in hungry hours costs 3.000 eur in revenue
+> 2. Efficiency – Simplify operations	Reduce incidents, manual interventions and operational effort across stores and HQ.	€10,250 in avoided operational costs
 >
-> Stability: an average incident takes 30 mins, operational disruption costs 10 mins per stores, we have 300 stores, one store hour costs 45 eur and manual work of 80 hours in total from stores and HQ with an average rate of 100 eur.
+> 3. Performance – Improve customer experience	Keep the platform fast and responsive, reduce friction and support conversion and repeat purchases.	Not yet quantified; treat as additional upside, not as part of the current business case.
 >
-> The lost contribution margin per 1000 eur revenue is 30%
+> Financial assumptions per incident
 >
-> The negative impact on customers means a 5% drop in repeat purchase.
+> - 30 minutes average incident duration.
 >
-> We prevent 4 incidents per year and the annual incremental investment is 100.00 eur
+> - €3,000 revenue impact per minute during hungry hours: €90,000 revenue at risk.
+>
+> - 30% contribution margin: €27,000 protected contribution margin.
+>
+> - Store disruption: 300 stores × 10 minutes × €45 per hour = €2,250.
+>
+> - Manual work: 80 hours × €100 per hour = €8,000.
+>
+> - Total indicative economic impact: €37,250 per incident.
+>
+> This assumes the revenue is genuinely lost rather than delayed or recovered, and that store disruption and manual work are additional costs rather than already included in the revenue impact.
+>
+> Annual business case
+>
+> Item	Calculation	Value
+>
+> Prevented incidents per year	4 × €37,250	€149,000
+>
+> Incremental annual investment		– €100,000
+>
+> Indicative annual net value	€149,000 – €100,000	€49,000
+>
+> Gross benefit / investment	€149,000 / €100,000	1.49×
+>
+> Simple annual ROI	€49,000 / €100,000	49%
+>
+> The case therefore depends heavily on whether four incidents per year can realistically be prevented and whether the estimated €37,250 impact per incident is supported by historical data.
 
 ## 2. The assumptions, ranked
 
